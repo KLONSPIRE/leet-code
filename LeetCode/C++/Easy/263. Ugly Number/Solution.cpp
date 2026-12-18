@@ -11,7 +11,7 @@ public:
         while(n % 5 == 0)
             n /= 5;
         
-        if(n > 1 || n < -1)
+        if(n > 1 || n < 0)
             return false;
         return true;
     }
