@@ -3,9 +3,6 @@ public:
     bool isUgly(int n) {
         if(n == 0)
             return false;
-        
-        if(n < 0)
-            n *= -1;
 
         while(n % 2 == 0)
             n /= 2;
@@ -13,8 +10,8 @@ public:
             n /= 3;
         while(n % 5 == 0)
             n /= 5;
-        
-        if(n > 1)
+        cout << n;
+        if(n > 1 || n < 0)
             return false;
         return true;
     }
