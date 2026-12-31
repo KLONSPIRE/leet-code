@@ -17,6 +17,6 @@ public:
                 high = mid - 1;
         }
 
-        return letters[0];
+        return letters[low%letters.size()];
     }
 };
