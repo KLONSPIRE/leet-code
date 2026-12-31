@@ -6,7 +6,7 @@ public:
         while(low <= high){
             int mid = low + (high - low)/2;
             if(letters[mid] == target){
-                while(mid < letters.size())
+                while(mid < letters.size() - 1)
                     if(letters[++mid] != target)
                         return letters[mid];
                 break;
@@ -15,7 +15,6 @@ public:
                 low = mid + 1;
             else
                 high = mid - 1;
-            cout << low << " " << mid << " " << high << endl;
         }
 
         return letters[0];
