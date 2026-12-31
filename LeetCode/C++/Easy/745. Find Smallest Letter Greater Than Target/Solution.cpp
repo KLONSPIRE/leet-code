@@ -10,6 +10,7 @@ public:
                     mid++;
                 if (mid + 1 < letters.size())
                     return letters[mid + 1];
+                return letters[0];
             } else if (letters[mid] < target)
                 low = mid + 1;
             else
